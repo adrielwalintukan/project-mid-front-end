@@ -1,0 +1,53 @@
+
+{
+  "user": {
+    "nama": "Adriel Walintukan",
+    "bio": "Saya adalah seorang mahasiswa semester 4 di Universitas Klabat yang sangat tertarik dengan pengembangan web dan kecerdasan buatan (AI). Saya memiliki hasrat besar untuk mempelajari hal-hal baru dan selalu bersemangat dalam menciptakan solusi inovatif yang dapat memberikan dampak positif. Saya selalu mencari tantangan baru untuk mengembangkan keterampilan saya dan memberikan kontribusi terbaik dalam setiap proyek yang saya kerjakan.",
+    "foto": "assets/me-new.png",
+    "cv": "/Adriel_Walintukan_CV.pdf",
+    "email": "adrielwalintukan27@gmail.com",
+    "github": "https://github.com/adrielwalintukan",
+    "linkedin": "https://www.linkedin.com/in/adrielwalintukan"
+  },
+  "certificates": [
+    { "id": 1, "image": "/assets/Sertifikat-CISSP.png", "title": "Sertifikat CISSP", "date": "2023-01-01", "description": "Description for certificate 1.", "url": "/assets/Sertifikat-CISSP.png" },
+    { "id": 2, "image": "/assets/Sertifikat-FRONTEND.png", "title": "Sertifikat FRONTEND", "date": "2023-02-01", "description": "Description for certificate 2.", "url": "/assets/Sertifikat-FRONTEND.png" },
+    { "id": 3, "image": "/assets/Sertifikat-IRIS.png", "title": "Sertifikat IRIS", "date": "2023-03-01", "description": "Description for certificate 3.", "url": "/assets/Sertifikat-IRIS.png" },
+    { "id": 4, "image": "/assets/Sertifikat-ITCS.png", "title": "Sertifikat ITCS", "date": "2023-04-01", "description": "Description for certificate 4.", "url": "/assets/Sertifikat-ITCS.png" },
+    { "id": 5, "image": "/assets/Sertifikat-PROXO.png", "title": "Sertifikat PROXO", "date": "2023-05-01", "description": "Description for certificate 5.", "url": "/assets/Sertifikat-PROXO.png" },
+    { "id": 6, "image": "/assets/Sertifikat-UVICS.png", "title": "Sertifikat UVICS", "date": "2023-06-01", "description": "Description for certificate 6.", "url": "/assets/Sertifikat-UVICS.png" }
+  ],
+  "assets": [
+    { "path": "/assets/AW.jpg" },
+    { "path": "/assets/me 1.jpg" },
+    { "path": "/assets/me 2.jpg" },
+    { "path": "/assets/me 3.jpg" },
+    { "path": "/assets/me 4.jpg" },
+    { "path": "/assets/me-new.png" },
+    { "path": "/assets/me.jpg" },
+    { "path": "/assets/oley.jpg" }
+  ],
+  "tools": [
+    { "name": "Colab", "path": "/tools/colab.png" },
+    { "name": "Git", "path": "/tools/git.png" },
+    { "name": "GitHub", "path": "/tools/github.png" },
+    { "name": "JavaScript", "path": "/tools/js.png" },
+    { "name": "Node.js", "path": "/tools/nodejs.png" },
+    { "name": "Pandas", "path": "/tools/pandas.png" },
+    { "name": "Python", "path": "/tools/python.png" },
+    { "name": "React.js", "path": "/tools/reactjs.png" },
+    { "name": "Tailwind CSS", "path": "/tools/tailwindcss.png" },
+    { "name": "TensorFlow", "path": "/tools/tensorflow.png" },
+    { "name": "Vite", "path": "/tools/vite.png" },
+    { "name": "VS Code", "path": "/tools/vscode.png" }
+  ],
+  "documents": [
+    { "path": "/Adriel_Walintukan_CV.pdf" },
+    { "path": "/fotoProfil.jpg" },
+    { "path": "/logo-me.png" },
+    { "path": "/Sertifikat-IRIS.pdf" },
+    { "path": "/Sertifikat-ShortMovie.pdf" },
+    { "path": "/Sertifikat-UVICS-WebDev.pdf" },
+    { "path": "/vite.svg" }
+  ]
+}
